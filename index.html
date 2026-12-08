@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aquela Fatia Confeitaria - Bolos artesanais feitos por encomenda, com ingredientes selecionados e entrega no dia combinado.">
+    <title>Aquela Fatia Confeitaria - Bolos Artesanais por Encomenda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .services-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+        .contact-info-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+        .gallery-grid .gallery-item { aspect-ratio: 1 / 1; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-cake-candles"></i>
+                    <span>Aquela Fatia</span>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#inicio" class="nav-link">Início</a></li>
+                        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                        <li><a href="#sabores" class="nav-link">Sabores</a></li>
+                        <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                        <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+                        <li><a href="#faq" class="nav-link">FAQ</a></li>
+                        <li><a href="#contato" class="nav-link">Pedidos</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Bolos Artesanais Feitos com Carinho para Cada Momento Especial</h1>
+                    <p class="hero-subtitle">Massa fofinha, recheios cremosos e ingredientes selecionados. Encomende pelo WhatsApp e receba no dia combinado.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="5000" data-suffix="+">5.000+</div>
+                            <div class="stat-label">Fatias Entregues</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="12" data-suffix="+">12+</div>
+                            <div class="stat-label">Sabores</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100" data-suffix="%">100%</div>
+                            <div class="stat-label">Feito à Mão</div>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20encomendar%20um%20bolo." target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Fazer Meu Pedido</a>
+                        <a href="#sabores" class="btn btn-outline">Ver Sabores</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-circle">
+                        <img src="img/framboesa.jpg" alt="Fatia de bolo de baunilha com geleia de framboesa" style="object-position: 30% 70%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img/chocolate.jpg" alt="Fatia de bolo de chocolate com camadas de brigadeiro" style="object-position: 50% 65%;">
+                    <div class="about-image-overlay"></div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">Quem Está por Trás da Aquela Fatia?</h2>
+                    <p class="about-description">
+                        Aquela Fatia nasceu na cozinha de casa, com receitas de família e muito amor por confeitaria. Hoje, cada bolo continua sendo feito por encomenda, em pequenas quantidades, para chegar fresquinho à sua mesa.
+                    </p>
+                    <p class="about-description">
+                        Usamos manteiga de verdade, chocolate de qualidade e frutas selecionadas. Sem massa pronta e sem pressa: o sabor é o nosso ponto de partida.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Produção artesanal e por encomenda</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ingredientes frescos e selecionados</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Receitas autorais testadas e aprovadas</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Decoração personalizada para sua festa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <h2 class="section-title text-center">Nossa Galeria</h2>
+            <p class="section-subtitle text-center">Um pouco do que sai do nosso forno</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/framboesa.jpg" alt="Bolo de framboesa" style="object-position: 30% 70%;">
+                    <div class="gallery-overlay"><h3>Baunilha com Framboesa</h3></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/cereja.jpg" alt="Bolo floresta negra com cerejas">
+                    <div class="gallery-overlay"><h3>Floresta Negra</h3></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/frutas-vermelhas.jpg" alt="Bolo com frutas vermelhas e chantilly">
+                    <div class="gallery-overlay"><h3>Chantilly e Frutas Vermelhas</h3></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/chocolate.jpg" alt="Bolo de chocolate" style="object-position: 50% 65%;">
+                    <div class="gallery-overlay"><h3>Chocolate Intenso</h3></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavors -->
+    <section class="services" id="sabores">
+        <div class="container">
+            <h2 class="section-title text-center">Nossos Sabores</h2>
+            <p class="section-subtitle text-center">Escolha o seu favorito e peça pelo WhatsApp</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="img/framboesa.jpg" alt="Bolo de baunilha com framboesa" style="object-position: 30% 70%;">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon"><i class="fas fa-seedling"></i></div>
+                        <h3 class="service-title">Baunilha com Framboesa</h3>
+                        <p class="service-description">Massa leve de baunilha, creme suave e geleia de framboesa caseira.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Fatia ou bolo inteiro</li>
+                            <li><i class="fas fa-check"></i> Ideal para aniversários</li>
+                        </ul>
+                        <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20o%20bolo%20de%20Baunilha%20com%20Framboesa." target="_blank" class="btn btn-primary btn-block">Pedir Este</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="img/chocolate.jpg" alt="Bolo de chocolate" style="object-position: 50% 65%;">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon"><i class="fas fa-cookie-bite"></i></div>
+                        <h3 class="service-title">Chocolate Intenso</h3>
+                        <p class="service-description">Camadas de massa de chocolate úmida com creme de chocolate cremoso.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Fatia ou bolo inteiro</li>
+                            <li><i class="fas fa-check"></i> Favorito dos chocólatras</li>
+                        </ul>
+                        <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20o%20bolo%20de%20Chocolate%20Intenso." target="_blank" class="btn btn-primary btn-block">Pedir Este</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="img/cereja.jpg" alt="Bolo floresta negra">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon"><i class="fas fa-heart"></i></div>
+                        <h3 class="service-title">Floresta Negra</h3>
+                        <p class="service-description">Chantilly fresco, cerejas, lascas de chocolate e massa macia.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Fatia ou bolo inteiro</li>
+                            <li><i class="fas fa-check"></i> Clássico que agrada a todos</li>
+                        </ul>
+                        <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20o%20bolo%20Floresta%20Negra." target="_blank" class="btn btn-primary btn-block">Pedir Este</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="img/frutas-vermelhas.jpg" alt="Bolo de chantilly com frutas vermelhas">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon"><i class="fas fa-crown"></i></div>
+                        <h3 class="service-title">Frutas Vermelhas</h3>
+                        <p class="service-description">Pão de ló fofinho, chantilly e cobertura de frutas vermelhas.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Fatia ou bolo inteiro</li>
+                            <li><i class="fas fa-check"></i> Perfeito para festas</li>
+                        </ul>
+                        <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20o%20bolo%20de%20Frutas%20Vermelhas." target="_blank" class="btn btn-primary btn-block">Pedir Este</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights" id="diferenciais">
+        <div class="container">
+            <h2 class="section-title text-center">Por Que Escolher Aquela Fatia?</h2>
+            <p class="section-subtitle text-center">O que faz o nosso bolo ser diferente</p>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3 class="highlight-title">Feito à Mão</h3>
+                    <p class="highlight-description">Cada bolo é preparado por encomenda, com atenção a cada detalhe, do recheio à decoração.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-leaf"></i></div>
+                    <h3 class="highlight-title">Ingredientes Selecionados</h3>
+                    <p class="highlight-description">Manteiga, chocolate e frutas de qualidade. Sem massa pronta e sem atalhos.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-palette"></i></div>
+                    <h3 class="highlight-title">Personalização</h3>
+                    <p class="highlight-description">Escolha sabor, tamanho e decoração para combinar com a sua comemoração.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"><i class="fas fa-truck"></i></div>
+                    <h3 class="highlight-title">Entrega ou Retirada</h3>
+                    <p class="highlight-description">Combine o melhor dia e horário. Seu bolo chega embalado com cuidado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title text-center">Como Encomendar</h2>
+            <p class="section-subtitle text-center">Simples, rápido e sem complicação</p>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">1. Chame no WhatsApp</h3>
+                        <p class="benefit-description">Conte a data, o número de pessoas e o sabor que você quer.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-receipt"></i></div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">2. Receba o Orçamento</h3>
+                        <p class="benefit-description">Você recebe valor e prazo na hora e confirma o pedido com o sinal.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-cake-candles"></i></div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">3. Preparamos com Carinho</h3>
+                        <p class="benefit-description">Seu bolo é feito fresquinho, próximo da data do evento.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon"><i class="fas fa-gift"></i></div>
+                    <div class="benefit-content">
+                        <h3 class="benefit-title">4. Entrega ou Retirada</h3>
+                        <p class="benefit-description">Receba em casa ou retire com a gente. É só aproveitar a festa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="depoimentos">
+        <div class="container">
+            <h2 class="section-title text-center">O Que Nossos Clientes Dizem</h2>
+            <p class="section-subtitle text-center">Quem provou, recomenda</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"O bolo do aniversário da minha filha estava lindo e delicioso. Acabou rapidinho e todo mundo pediu o contato!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Maria Silva" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Maria Silva</h4>
+                            <p class="testimonial-position">Aniversário infantil</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Massa fofinha e recheio na medida certa, nada enjoativo. Chegou no horário combinado e muito bem embalado."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="João Pedro" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">João Pedro</h4>
+                            <p class="testimonial-position">Cliente recorrente</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Encomendei o de chocolate para o casamento de uma amiga e foi o mais elogiado da mesa de doces. Atendimento impecável!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Ana Carolina" class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <h4 class="testimonial-name">Ana Carolina</h4>
+                            <p class="testimonial-position">Mesa de doces</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title text-center">Perguntas Frequentes</h2>
+            <p class="section-subtitle text-center">Tire suas dúvidas antes de encomendar</p>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Com quanto tempo de antecedência devo encomendar?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Recomendamos pedir com pelo menos 3 dias de antecedência. Para bolos decorados ou datas de grande procura, o ideal é falar com a gente com uma semana de antecedência.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quais são os tamanhos disponíveis?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Fazemos bolos pequenos, médios e grandes, além de fatias para quem quer experimentar. Informe o número de convidados e indicamos o tamanho ideal.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Vocês fazem entrega?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim. Entregamos na região e também é possível retirar com a gente. A taxa de entrega varia conforme o endereço e é informada no orçamento.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Posso personalizar a decoração?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Pode! Envie uma foto de referência, as cores ou o tema da festa e adaptamos a decoração ao seu pedido.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quais formas de pagamento vocês aceitam?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceitamos Pix e cartão. O pedido é confirmado com um sinal, e o restante é pago na entrega ou retirada.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <h2 class="section-title text-center">Faça Seu Pedido</h2>
+            <p class="section-subtitle text-center">Fale com a gente e garanta o bolo da sua comemoração</p>
+            <div class="contact-content">
+                <div class="contact-info-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+                        <h3 class="contact-info-title">WhatsApp</h3>
+                        <p class="contact-info-text">(00) 90000-0000</p>
+                        <a href="https://wa.me/5500900000000" target="_blank" class="contact-info-link">Chamar agora</a>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fab fa-instagram"></i></div>
+                        <h3 class="contact-info-title">Instagram</h3>
+                        <p class="contact-info-text">@aquelafatia</p>
+                        <a href="https://instagram.com/aquelafatia" target="_blank" class="contact-info-link">Ver mais bolos</a>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+                        <h3 class="contact-info-title">Atendimento</h3>
+                        <p class="contact-info-text">Segunda a Sábado: 8h - 18h</p>
+                        <p class="contact-info-text">Entrega e retirada com hora marcada</p>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <h3 class="contact-cta-title">Vai ter festa? Deixa o bolo com a gente!</h3>
+                    <p class="contact-cta-text">Mande uma mensagem com a data e o sabor desejado e receba seu orçamento rapidinho.</p>
+                    <div class="contact-cta-buttons">
+                        <a href="https://wa.me/5500900000000?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" class="btn btn-primary">Pedir Orçamento</a>
+                        <a href="tel:+5500900000000" class="btn btn-outline">Ligar Agora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="footer-title"><i class="fas fa-cake-candles"></i> Aquela Fatia</h3>
+                    <p class="footer-description">Bolos artesanais feitos por encomenda, com ingredientes selecionados e muito carinho em cada camada.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/aquelafatia" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5500900000000" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#sabores">Sabores</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-column-title">Contato</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fab fa-whatsapp"></i> <span>(00) 90000-0000</span></li>
+                        <li><i class="fas fa-clock"></i> <span>Seg - Sáb: 8h às 18h</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2024 Aquela Fatia Confeitaria. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Política de Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
